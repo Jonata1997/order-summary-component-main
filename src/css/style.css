@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+body {
+    background: var(--background-color) url(../../images/pattern-background-desktop.svg) no-repeat top center / contain;
+    color: var(--text-color);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+
+.card {
+    background-color: #ffffff;
+    max-width: 400px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card-hero {
+    max-width: 100%;
+}
+
+.card-content {
+    padding: 2rem;
+    text-align: center;
+}
+
+.card-title {
+    color: var(--title-color);
+    font-size: 1.5rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+
+.card-description {
+    font-weight: 500;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    line-height: 1.5
+}
+
+.plan-info {
+    background-color: var(--annual-plan-color);
+    display: flex;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 2rem;
+    gap: 1rem;
+}
+
+.plan-title {
+    color: var(--title-color);
+    font-size: 1rem;
+    font-weight: 900;
+    margin: 0;
+}
+
+.plan-price {
+    color: var(--text-color);
+    font-size: 0.9rem;
+    margin-top: 2px;
+}
+
+.plan-info a {
+    color: var(--buttons-color);
+    margin-left: auto;
+    transition: 0.3s;
+}
+
+.button {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.btn {
+    font-size: 16px;
+    font-weight: 700;
+    padding: 12px;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--buttons-color);
+    box-shadow: 0 10px 15px var(--title-color);
+    color: #ffffff;
+}
+
+.btn-secondary {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.btn-secondary:hover {
+    background-color: var(--buttons-color);
+    color: #ffffff;
+    box-shadow: 0 10px 15px var(--title-color)
+}
+
+@media (max-width: 375px) {
+    body {
+        background: var(--background-color) url(../../images/pattern-background-mobile.svg) no-repeat top center / contain;
+    }
+
+    .card {
+        width: 90%;
+        margin: 2rem auto;
+    }
+
+    .card-content {
+        padding: 24px;
+        text-align: center;
+    }
+
+    .plan-info {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 1rem;
+    }
+}
